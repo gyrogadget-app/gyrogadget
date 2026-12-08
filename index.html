@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GyroGadget – Schlaganalyse für Badminton</title>
+<meta name="description" content="GyroGadget: 15 g leichter Sensor am Badmintonschläger und App für Android. Jeder Schlag live gemessen – Schlagart, Tempo, Statistik, Trainermodus. Ohne Konto, ohne Cloud.">
+<meta name="theme-color" content="#0f1318">
+<link rel="icon" href="bilder/favicon.png">
+<style>
+@font-face{font-family:'Michroma';src:url(schriften/Michroma-Regular.ttf) format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url(schriften/SpaceGrotesk.ttf) format('truetype');font-weight:300 700;font-display:swap}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0f1318}
+a{color:#4fa8ff}a:hover{color:#8cc6ff}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #0f1318; color: #eef1f4; font-family: 'Space Grotesk', system-ui, sans-serif; overflow-x: hidden">
+
+<header style="border-bottom: 1px solid #1f262f">
+<nav style="max-width: 1180px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px" aria-label="Hauptnavigation">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #eef1f4"><svg width="40" height="44" viewBox="14 -26 214 232" aria-hidden="true"><path d="M50.6 169.4 A 84 84 0 0 1 50.6 50.6" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round"></path>
+<path d="M58 44 A 84 84 0 0 1 162 44" fill="none" stroke="#00a888" stroke-width="10" stroke-linecap="round"></path>
+<path d="M169.4 50.6 A 84 84 0 0 1 169.4 169.4" fill="none" stroke="#e76624" stroke-width="10" stroke-linecap="round"></path>
+<g stroke="#6f7a87" stroke-width="3" stroke-linecap="round">
+<line x1="110" y1="38" x2="110" y2="48"></line><line x1="59" y1="59" x2="66" y2="66"></line><line x1="161" y1="59" x2="154" y2="66"></line><line x1="38" y1="110" x2="48" y2="110"></line><line x1="182" y1="110" x2="172" y2="110"></line>
+</g>
+<g transform="rotate(30 110 110)">
+<line x1="110" y1="110" x2="110" y2="74" stroke="#eef1f4" stroke-width="5" stroke-linecap="round"></line>
+<ellipse cx="110" cy="58" rx="12" ry="17" fill="#171c23" stroke="#eef1f4" stroke-width="5"></ellipse>
+</g>
+<g transform="translate(110 110) rotate(-50)">
+<path d="M94 -11 C 104 -18, 112 -4, 122 -11 S 132 -14, 136 -8" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round"></path>
+<path d="M98 0 C 108 7, 116 -7, 126 0 S 133 2, 136 0" fill="none" stroke="#00a888" stroke-width="4" stroke-linecap="round"></path>
+<path d="M94 11 C 104 18, 112 4, 122 11 S 132 14, 136 8" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round"></path>
+<path d="M136 -10 L 156 -5 L 156 5 L 136 10 Z" fill="#eef1f4"></path>
+<path d="M136 -4 L 156 -2 M136 4 L 156 2" stroke="#171c23" stroke-width="1.5"></path>
+<circle cx="162" cy="0" r="7" fill="#eef1f4"></circle>
+</g>
+<circle cx="110" cy="110" r="10" fill="#4fa8ff"></circle>
+<circle cx="110" cy="110" r="17" fill="none" stroke="#4fa8ff" stroke-width="2" opacity="0.5"></circle>
+</svg><span style="font-family: 'Michroma', sans-serif; font-size: 18px">GyroGadget</span></a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 16px">
+<a href="#funktionen" style="color: #b4bdc8; text-decoration: none">Funktionen</a>
+<a href="#so-gehts" style="color: #b4bdc8; text-decoration: none">So geht's</a>
+<a href="#sensor" style="color: #b4bdc8; text-decoration: none">Sensor</a>
+<a href="#datenschutz" style="color: #b4bdc8; text-decoration: none">Datenschutz</a>
+</div>
+</nav>
+</header>
+
+<main id="top" style="max-width: 1180px; margin: 0 auto; padding: 0 24px">
+
+<section style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding: 72px 0 56px">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #a3adb9">Schlaganalyse für Badminton</p>
+<h1 style="margin: 0; font-size: clamp(40px, 5.5vw, 70px); line-height: 1.04; font-weight: 700; letter-spacing: -1px">Jeder Schlag.<br><span style="color: #4fa8ff">Gemessen.</span></h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #b4bdc8; max-width: 540px">Ein kleiner Sensor am Schlägergriff misst jeden Schwung – mit Gehäuse und Halterung wiegt er nur 15 g. Die App zeigt dir live, wie schnell und wie hart du schlägst, welche Schläge du spielst und wie du dich über viele Trainings entwickelst.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#play" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 12px; background: #338ced; color: #ffffff; font-size: 17px; font-weight: 600; text-decoration: none">Bald bei Google Play</a>
+<a href="#sensor" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 12px; border: 1px solid #3a434f; color: #eef1f4; font-size: 17px; font-weight: 600; text-decoration: none">Sensor anfragen</a>
+</div>
+<p style="margin: 0; font-size: 15px; color: #a3adb9">Für Android. Kein Konto, keine Werbung, keine Cloud.</p>
+</div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; justify-content: center; align-items: center; padding: 24px 0">
+<div style="perspective: 1800px; margin-right: -70px; margin-top: 70px; opacity: 0.92">
+<div style="position: relative; width: 230px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 30px; padding: 6px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(28deg) rotateX(8deg) rotateZ(-3deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 24px; overflow: hidden; background: #000000">
+<img src="bilder/2-schlaege.jpg" alt="App-Ansicht Schläge mit Verteilung nach Schlagart" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 9px; height: 9px; margin-left: -5px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div>
+<div style="perspective: 1800px; position: relative">
+<div style="position: relative; width: 300px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 39px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(-22deg) rotateX(7deg) rotateZ(2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 32px; overflow: hidden; background: #000000">
+<video src="bilder/live.mp4" poster="bilder/live-poster.jpg" autoplay muted loop playsinline aria-label="Bildschirmaufnahme der Live-Ansicht: der Schläger dreht sich in 3D mit, ein Smash wird erkannt" style="display: block; width: 100%; height: auto; margin-top: 4.2%"></video>
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Kennzahlen" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; padding: 0 0 72px">
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 24px"><p style="margin: 0 0 6px; font-size: 32px; font-weight: 700; color: #4fa8ff">1666</p><p style="margin: 0; font-size: 15px; color: #b4bdc8">Messwerte pro Sekunde für die Schlagkurven</p></div>
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 24px"><p style="margin: 0 0 6px; font-size: 32px; font-weight: 700; color: #2dd4b0">15 g</p><p style="margin: 0; font-size: 15px; color: #b4bdc8">wiegt der ganze Sensor mit Gehäuse und Halterung</p></div>
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 24px"><p style="margin: 0 0 6px; font-size: 32px; font-weight: 700; color: #f0884a">5000+</p><p style="margin: 0; font-size: 15px; color: #b4bdc8">Schläge speichert der Sensor selbst und liefert sie nach</p></div>
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 24px"><p style="margin: 0 0 6px; font-size: 32px; font-weight: 700; color: #eef1f4">0</p><p style="margin: 0; font-size: 15px; color: #b4bdc8">Daten in der Cloud – alles bleibt auf deinem Handy</p></div>
+</section>
+
+<div id="funktionen">
+<h2 style="margin: 0 0 8px; font-size: clamp(30px, 3.6vw, 46px); font-weight: 700">Was die App kann</h2>
+<p style="margin: 0 0 16px; font-size: 18px; color: #b4bdc8">Echte Ansichten aus der App. Die Live-Ansicht ist eine Bildschirmaufnahme vom echten Training, die übrigen Bilder zeigen Beispieldaten.</p>
+<section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4fa8ff">Live</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Sieh jeden Schwung, während du spielst</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Der Schläger dreht sich in 3D mit, inklusive Schwungbahn. Nach jedem Schlag stehen Schlagart, Tempo, Beschleunigung, Dauer und Drehung sofort auf dem Handy.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">Schlagart mit Sicherheit in Prozent</li><li style="margin: 0 0 8px">Treffer oder verfehlt</li><li style="margin: 0 0 8px">Akku und Empfang des Sensors immer im Blick</li></ul>
+</div><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(-20deg) rotateX(6deg) rotateZ(2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<video src="bilder/live.mp4" poster="bilder/live-poster.jpg" autoplay muted loop playsinline aria-label="Bildschirmaufnahme der Live-Ansicht: der Schläger dreht sich in 3D mit, ein Smash wird erkannt" style="display: block; width: 100%; height: auto; margin-top: 4.2%"></video>
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div></section><section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(20deg) rotateX(6deg) rotateZ(-2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<img src="bilder/3-statistik.jpg" alt="App-Ansicht Statistik mit Kennzahlen des Tages" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #2dd4b0">Statistik</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Jedes Training auf einen Blick</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Alle Schläge eines Tages als Liste und als Verteilung nach Schlagart. Die Statistik zeigt Kennzahlen, den Verlauf des Tages und deine Bestwerte. Frühere Tage lassen sich vergleichen.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">Aktive Zeit, Schläge pro Minute, harte Schläge</li><li style="margin: 0 0 8px">Höchste und durchschnittliche Drehung</li><li style="margin: 0 0 8px">Export als CSV-Datei</li></ul>
+</div></section><section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #f0884a">Schlagarten</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Clear, Smash, Drop, Netz – deine Schläge</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">GyroGadget erkennt Clear, Smash, Drop und Netz/Unterhand. Die Erkennung lernst du mit deinen eigenen Schlägen an: Schlagart wählen, ein paar Mal schlagen, fertig. Namen kannst du selbst vergeben.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">Bis zu 8 eigene Schlagarten</li><li style="margin: 0 0 8px">Einlernen mit mindestens 5 Schlägen</li></ul>
+</div><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(-20deg) rotateX(6deg) rotateZ(2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<img src="bilder/4-schlagarten.jpg" alt="App-Ansicht Schlagarten mit Einlernen" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div></section><section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(20deg) rotateX(6deg) rotateZ(-2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<img src="bilder/5-kurven.jpg" alt="App-Ansicht Kurven mit Beschleunigungsverlauf eines Schlags" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #4fa8ff">Messkurven</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Bis ins Detail: 1666 Messwerte pro Sekunde</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Für Technik-Fans: Zu jedem Schlag gibt es die Messkurven von Beschleunigung und Drehung. Treffer, verfehlte Bälle und Rahmentreffer kannst du markieren.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">400 Messwerte pro Schlag</li><li style="margin: 0 0 8px">Gezielt ein- und ausschaltbar, um Akku zu sparen</li></ul>
+</div></section><section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #2dd4b0">Tracken &amp; vergleichen</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Dein Spiel tracken – und dich mit anderen messen</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">GyroGadget zeichnet dein eigenes Spiel Training für Training auf, so siehst du, wie du besser wirst. Haben deine Mitspieler auch einen Sensor, verbindet ihr bis zu vier gleichzeitig und seht die Werte jedes Spielers einzeln oder alle zusammen.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">Deine Entwicklung über alle Trainings</li><li style="margin: 0 0 8px">Bis zu 4 Sensoren gleichzeitig, jeder mit eigenem Namen</li><li style="margin: 0 0 8px">Werte pro Spieler oder für alle zusammen</li></ul>
+</div><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(-20deg) rotateX(6deg) rotateZ(2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<img src="bilder/6-einstellungen.jpg" alt="App-Ansicht Einstellungen mit den Sensoren von Luca und Jonas" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div></section><section style="display: flex; flex-wrap: wrap; align-items: center; gap: 64px; padding: 64px 0; border-top: 1px solid #1f262f"><div style="flex: 0 1 340px; display: flex; justify-content: center; padding: 24px 0"><div style="perspective: 1800px; ">
+<div style="position: relative; width: 290px; max-width: 100%; aspect-ratio: 412 / 912; border-radius: 38px; padding: 8px; box-sizing: border-box; background: linear-gradient(135deg, #5b636e 0%, #2a2f36 30%, #14171c 55%, #3a414b 100%); box-shadow: 0 2px 0 1px #6b7480 inset, 24px 40px 60px rgba(0,0,0,0.55), 6px 10px 18px rgba(0,0,0,0.4); transform: rotateY(20deg) rotateX(6deg) rotateZ(-2deg)">
+<div style="position: absolute; right: -3px; top: 24%; width: 4px; height: 12%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: absolute; right: -3px; top: 39%; width: 4px; height: 6%; border-radius: 2px; background: #4a525d"></div>
+<div style="position: relative; width: 100%; height: 100%; border-radius: 30px; overflow: hidden; background: #000000">
+<img src="bilder/8-trainer.jpg" alt="App-Ansicht Trainermodus: Spielfeld mit Luca gegen Jonas und Spielvergleich" style="display: block; width: 100%; height: auto; margin-top: 4.2%">
+<div style="position: absolute; top: 1.4%; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: #05070a; box-shadow: 0 0 0 2px #11151a"></div>
+<div style="position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0) 45%); pointer-events: none"></div>
+</div>
+</div>
+</div></div><div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #f0884a">Trainermodus (Beta)</p>
+<h3 style="margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.15; font-weight: 700; color: #eef1f4">Spielen, Team gegen Team</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Im Trainermodus spielt ihr 1 gegen 1 oder 2 gegen 2. Auf dem Spielfeld steht bei jedem Spieler sein letzter Schlag mit Schlagart und Tempo, live während des Spiels. Nach dem Spiel zeigt der Vergleich, wer wie viele Schläge gemacht hat und wie schnell.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 16px; line-height: 1.5; color: #b4bdc8"><li style="margin: 0 0 8px">1 gegen 1 oder 2 gegen 2, Sensoren Team A oder B zuordnen</li><li style="margin: 0 0 8px">Spielfeld mit dem letzten Schlag jedes Spielers</li><li style="margin: 0 0 8px">Vergleich je Spieler und Team: Schläge, Schlagarten, Ø und max. km/h</li><li style="margin: 0 0 8px">Alle Spiele bleiben gespeichert</li></ul>
+</div></section>
+</div>
+
+<section id="so-gehts" style="padding: 72px 0; border-top: 1px solid #1f262f">
+<h2 style="margin: 0 0 32px; font-size: clamp(30px, 3.6vw, 46px); font-weight: 700">So geht's</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: 'Michroma', sans-serif; font-size: 22px; color: #4fa8ff">01</p><h3 style="margin: 0; font-size: 22px">Sensor anbringen</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #b4bdc8">Den GyroGadget-Sensor unten am Schlägergriff befestigen. Komplett mit Gehäuse und Halterung wiegt er nur 15 g. Einmal kalibrieren, fertig.</p></div>
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: 'Michroma', sans-serif; font-size: 22px; color: #2dd4b0">02</p><h3 style="margin: 0; font-size: 22px">Mit dem Handy verbinden</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #b4bdc8">App öffnen, Sensor per Bluetooth koppeln. Die Aufzeichnung läuft auch bei ausgeschaltetem Bildschirm.</p></div>
+<div style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-family: 'Michroma', sans-serif; font-size: 22px; color: #f0884a">03</p><h3 style="margin: 0; font-size: 22px">Spielen und auswerten</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #b4bdc8">Jeder Schlag landet live in der App. Nach dem Training siehst du Statistik, Schlagarten und Verlauf.</p></div>
+</div>
+</section>
+
+<section id="datenschutz" style="padding: 72px 0; border-top: 1px solid #1f262f; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 360px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(30px, 3.6vw, 46px); font-weight: 700">Deine Daten bleiben bei dir</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Die App braucht keinen Internetzugang. Der Sensor spricht nur per Bluetooth mit deinem Handy, und dort bleiben alle Daten.</p>
+</div>
+<ul style="flex: 1 1 360px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 17px; color: #d5dbe2">
+<li style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; border-radius: 12px; padding: 16px 20px">Kein Konto, keine Anmeldung</li>
+<li style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; border-radius: 12px; padding: 16px 20px">Keine Werbung, kein Tracking</li>
+<li style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; border-radius: 12px; padding: 16px 20px">Export als CSV, wann du willst</li>
+<li style="background: #171c23; border: 1px solid #232a33; border-radius: 16px; border-radius: 12px; padding: 16px 20px">Alle Daten mit einem Tipp löschen</li>
+</ul>
+</section>
+
+<section id="sensor" style="margin: 0 0 72px; padding: 48px; background: #171c23; border: 1px solid #232a33; border-radius: 16px; border-radius: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: clamp(28px, 3.2vw, 40px); font-weight: 700">Den Sensor bekommen</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #b4bdc8">Die App ist kostenlos. Für die Messung brauchst du den GyroGadget-Sensor. Preis und Lieferzeit auf Anfrage an <a href="mailto:gyrogadget.app@gmail.com" style="color:#4fa8ff">gyrogadget.app@gmail.com</a>.</p>
+<p id="play" style="margin: 0; font-size: 16px; color: #a3adb9">Die App erscheint in Kürze bei Google Play. Ohne Sensor kannst du sie im Probemodus mit Beispieldaten ausprobieren.</p>
+</div>
+<a href="mailto:gyrogadget.app@gmail.com?subject=GyroGadget-Sensor" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 12px; background: #e76624; color: #ffffff; font-size: 17px; font-weight: 600; text-decoration: none">Per E-Mail anfragen</a>
+</section>
+
+</main>
+
+<footer style="border-top: 1px solid #1f262f">
+<div style="max-width: 1180px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.6; color: #a3adb9">
+<div style="display: flex; align-items: center; gap: 12px"><svg width="28" height="31" viewBox="14 -26 214 232" aria-hidden="true"><path d="M50.6 169.4 A 84 84 0 0 1 50.6 50.6" fill="none" stroke="#338ced" stroke-width="10" stroke-linecap="round"></path>
+<path d="M58 44 A 84 84 0 0 1 162 44" fill="none" stroke="#00a888" stroke-width="10" stroke-linecap="round"></path>
+<path d="M169.4 50.6 A 84 84 0 0 1 169.4 169.4" fill="none" stroke="#e76624" stroke-width="10" stroke-linecap="round"></path>
+<g stroke="#6f7a87" stroke-width="3" stroke-linecap="round">
+<line x1="110" y1="38" x2="110" y2="48"></line><line x1="59" y1="59" x2="66" y2="66"></line><line x1="161" y1="59" x2="154" y2="66"></line><line x1="38" y1="110" x2="48" y2="110"></line><line x1="182" y1="110" x2="172" y2="110"></line>
+</g>
+<g transform="rotate(30 110 110)">
+<line x1="110" y1="110" x2="110" y2="74" stroke="#eef1f4" stroke-width="5" stroke-linecap="round"></line>
+<ellipse cx="110" cy="58" rx="12" ry="17" fill="#171c23" stroke="#eef1f4" stroke-width="5"></ellipse>
+</g>
+<g transform="translate(110 110) rotate(-50)">
+<path d="M94 -11 C 104 -18, 112 -4, 122 -11 S 132 -14, 136 -8" fill="none" stroke="#338ced" stroke-width="4" stroke-linecap="round"></path>
+<path d="M98 0 C 108 7, 116 -7, 126 0 S 133 2, 136 0" fill="none" stroke="#00a888" stroke-width="4" stroke-linecap="round"></path>
+<path d="M94 11 C 104 18, 112 4, 122 11 S 132 14, 136 8" fill="none" stroke="#e76624" stroke-width="4" stroke-linecap="round"></path>
+<path d="M136 -10 L 156 -5 L 156 5 L 136 10 Z" fill="#eef1f4"></path>
+<path d="M136 -4 L 156 -2 M136 4 L 156 2" stroke="#171c23" stroke-width="1.5"></path>
+<circle cx="162" cy="0" r="7" fill="#eef1f4"></circle>
+</g>
+<circle cx="110" cy="110" r="10" fill="#4fa8ff"></circle>
+<circle cx="110" cy="110" r="17" fill="none" stroke="#4fa8ff" stroke-width="2" opacity="0.5"></circle>
+</svg><span>© 2026 GyroGadget</span></div>
+<div><strong style="color: #d5dbe2">Impressum</strong><br>GyroGadget<br><a href="mailto:gyrogadget.app@gmail.com">gyrogadget.app@gmail.com</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><a href="datenschutz/">Datenschutzerklärung</a><span>Android ist eine Marke von Google LLC.</span></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
