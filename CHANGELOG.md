@@ -1,0 +1,51 @@
+# GyroGadget – Versionshistorie
+
+Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
+
+## 1.0.7 – 08.12.2026
+
+- Versionshistorie in den Einstellungen unter Info zum Aufklappen
+
+## 1.0.6 – 08.12.2026
+
+- Treffer, verfehlt oder Rahmen bei jedem Schlag im Live-Bild: Die Kurven-Aufzeichnung ist jetzt immer an
+- Noch nichts eingelernt? Der Hinweis „Treffer? einlernen“ im Live-Bild führt direkt zu den Kurven
+- Speicher bleibt im Rahmen: Von den nicht markierten Kurven bleiben je Sensor die neuesten 3000, markierte immer
+
+## 1.0.5 – 08.12.2026
+
+- Einführung beim ersten Start mit Bildern: Sensor verbinden, Schläger anlegen und benennen, Probeschlag, Rundgang durch die App
+- Ein Sensor für bis zu 3 Schläger: Treffer-Erkennung je Schläger einlernen
+- Hinweis auf neue Versionen beim Start (abschaltbar unter Einstellungen → App)
+- Die App fragt erst nach Bluetooth, wenn du einen Sensor verbinden willst
+
+## 1.0.4 – 08.12.2026
+
+- Datenschutzerklärung und Webseite verlinkt
+
+## 1.0.3 – 07.12.2026
+
+- Bringt Sensor-Firmware 1.0.1 mit, die App bietet das Update von selbst an
+
+## 1.0.2 – 07.12.2026
+
+- Bis zu 3 Schläger je Sensor, mit eigenen Kurven und eigener Treffer-Erkennung
+- Geführtes Einlernen für Schlagarten und für Treffer, verfehlt und Rahmen
+- Die Treffer-Erkennung stellt sich nach jeder Markierung selbst nach
+- Kopfzeile neu: Hell/Dunkel und Einstellungen neben dem Logo, gewählter Schläger in der Statuszeile
+- Treffer-Ergebnis rechts neben der Schlagart
+
+## 1.0.1 – 05.12.2026
+
+- Firmware-Update des Sensors per Bluetooth direkt aus der App
+- Sensor-Firmware 1.0.0: speichert gut 5.000 Schläge, auch ohne Handy in der Nähe
+- Trainermodus: Spielfeld mit freien Plätzen
+- Hinweis „Schläger ruhig halten“, bis sich das 3D-Bild ausgerichtet hat
+- Reiter Schläge vor Statistik
+
+## 1.0.0 – 03.12.2026
+
+- Erste vollständige Version: Schläger live in 3D, Schläge, Statistik, Schlagarten, Kurven
+- Bis zu 4 Sensoren gleichzeitig, Trainermodus (Beta)
+- Demo ohne Sensor, CSV-Export über das Teilen-Menü, alle Daten löschen
+- Randlose Darstellung auf neuen Android-Versionen
