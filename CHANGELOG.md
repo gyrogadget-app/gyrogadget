@@ -2,6 +2,10 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.11 – 09.12.2026
+
+- Lizenzen der Sensor-Firmware (Zephyr, nrfx, Picolibc) in den Einstellungen unter Info, mit vollständigen Lizenztexten
+
 ## 1.0.10 – 09.12.2026
 
 - Vor dem Sensor-Update fragt die App eigens nach, ob das USB-Kabel abgezogen ist, und startet nicht, solange der Sensor noch USB-Strom meldet
