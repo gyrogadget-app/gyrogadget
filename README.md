@@ -21,11 +21,6 @@ Die App meldet beim Start selbst, wenn es eine neue Version gibt (abschaltbar un
 Das Update einfach über die installierte App installieren – alle Schläge und Einstellungen bleiben erhalten.
 Alle Versionen: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) · Änderungen: [CHANGELOG.md](CHANGELOG.md)
 
-**Sensor-Updates:** Bringt die App eine neue Firmware für den Sensor mit, bietet sie das Update beim Verbinden an
-(dauert etwa 2 Minuten, per Bluetooth). **Vorher das USB-Kabel vom Sensor abziehen** – mit Kabel bricht das Update ab.
-Hängt ein Sensor danach (startet nicht mehr): per USB an einen Computer anschließen, zweimal schnell den Knopf drücken
-und die Datei `gg-sensor-….uf2` aus dem neuesten [Release](https://github.com/gyrogadget-app/gyrogadget/releases/latest)
-auf das Laufwerk **XIAO-SENSE** kopieren. Danach einmal den Knopf drücken, um ihn einzuschalten.
 
 ## Was die App kann
 
@@ -75,11 +70,6 @@ The app tells you at start-up when a new version is available (can be switched o
 Install the update over the existing app – all shots and settings are kept.
 All versions: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases)
 
-**Sensor updates:** when the app brings new firmware for the sensor, it offers the update on connecting (about
-2 minutes, via Bluetooth). **Unplug the sensor’s USB cable first** – with the cable attached the update fails.
-If a sensor hangs afterwards (no longer starts): connect it to a computer via USB, press the button twice quickly and
-copy `gg-sensor-….uf2` from the latest [release](https://github.com/gyrogadget-app/gyrogadget/releases/latest) to the
-**XIAO-SENSE** drive. Then press the button once to switch it on.
 
 ## Privacy
 
