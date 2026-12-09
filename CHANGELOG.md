@@ -2,6 +2,19 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.10 – 09.12.2026
+
+- Vor dem Sensor-Update fragt die App eigens nach, ob das USB-Kabel abgezogen ist, und startet nicht, solange der Sensor noch USB-Strom meldet
+
+## 1.0.9 – 09.12.2026
+
+- Sensor-Update: Schlagerkennung im Sensor einstellbar (Vorbereitung für weitere Sportarten)
+- Bringt Sensor-Firmware 1.1.0 mit, die App bietet das Update von selbst an
+
+## 1.0.8 – 09.12.2026
+
+- Neuer Sensor startet mit leerer Statistik: Schläge, die schon vorher auf dem Sensor gespeichert waren, werden nicht mehr übernommen
+
 ## 1.0.7 – 08.12.2026
 
 - Versionshistorie in den Einstellungen unter Info zum Aufklappen
