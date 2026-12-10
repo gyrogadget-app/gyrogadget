@@ -2,6 +2,10 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.14 – 10.12.2026
+
+- Demo ohne Sensor zeigt dieselben zwei Schlagarten wie ein neuer Sensor („Clear/Smash/Drop“ und „Netz/Unterhand“)
+
 ## 1.0.13 – 10.12.2026
 
 - Meine Sensoren: Jede Zeile ist gleich aufgebaut, nichts verrutscht mehr, wenn ein anderer Sensor ins 3D-Bild kommt
