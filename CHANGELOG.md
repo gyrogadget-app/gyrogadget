@@ -2,6 +2,12 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.13 – 10.12.2026
+
+- Meine Sensoren: Jede Zeile ist gleich aufgebaut, nichts verrutscht mehr, wenn ein anderer Sensor ins 3D-Bild kommt
+- Sensor ein- und ausschalten in der App geht nur noch alle 2,5 Sekunden; schnelles Hin und Her ließ die Verbindung lange hängen
+- Bringt Sensor-Firmware 1.1.2 mit: Auch der Taster am Sensor schaltet höchstens alle 2,5 Sekunden ein oder aus
+
 ## 1.0.12 – 10.12.2026
 
 - Bringt Sensor-Firmware 1.1.1 mit, die App bietet das Update von selbst an: 3D-Lage auch bei Sensoren, deren Bewegungssensor ab Werk etwas ungenauer ist
