@@ -2,6 +2,13 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.15 – 10.12.2026
+
+- Große Schrift in Android: Reiter, Live-Bild, Kurven und Legenden passen auf den Bildschirm (Schrift wächst bis 130 %)
+- Kopfzeile mit Reitern bleibt beim Blättern auch auf langen Seiten oben stehen
+- Statistik: Trainings-Tabelle ohne abgeschnittene Spalte, Ermüdung nur bei Trainings über 5 Minuten
+- Schlagarten: Knöpfe für Erkennung und Grenzen sind gesperrt, solange keine Schlagarten gespeichert sind
+
 ## 1.0.14 – 10.12.2026
 
 - Demo ohne Sensor zeigt dieselben zwei Schlagarten wie ein neuer Sensor („Clear/Smash/Drop“ und „Netz/Unterhand“)
