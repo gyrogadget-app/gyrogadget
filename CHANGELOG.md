@@ -2,6 +2,16 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.12 – 10.12.2026
+
+- Bringt Sensor-Firmware 1.1.1 mit, die App bietet das Update von selbst an: 3D-Lage auch bei Sensoren, deren Bewegungssensor ab Werk etwas ungenauer ist
+- Mehrere Sensoren: Tipp auf die Sensor-Anzeige oben wählt, welcher Sensor im Live-Bild zu sehen ist
+- Sensor-Update mit mehreren Sensoren: Die anderen Sensoren werden für die Dauer getrennt, damit das Update schnell und sicher durchläuft
+- Hell/Dunkel nur noch in den Einstellungen (Knopf oben entfernt)
+- Neue Sensoren starten mit den zusammengefassten Schlagarten „Clear/Smash/Drop“ und „Netz/Unterhand“
+- Versehentlich gestartete Spiele (unter 1 Minute) werden nicht gespeichert
+- Kleinigkeiten: Kurven-Beschriftung nicht mehr verdeckt, Namensfelder einheitlich, neue Ansicht beginnt oben
+
 ## 1.0.11 – 09.12.2026
 
 - Lizenzen der Sensor-Firmware (Zephyr, nrfx, Picolibc) in den Einstellungen unter Info, mit vollständigen Lizenztexten
