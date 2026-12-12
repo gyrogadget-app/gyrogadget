@@ -2,6 +2,14 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.17 – 12.12.2026
+
+- Spielfeld und Spiele: Die Schlagart steht jetzt bei allen Spielern, nicht nur beim Sensor im Live-Bild. Ein Sensor ohne eigene Erkennung übernimmt die eines schon eingelernten Sensors (vorher „nicht erkannt“)
+- Statistik im neuen Design der Spielauswertung: Kopfkarte mit höchstem Tempo, Ringe für Schlagarten und Tempo-Bereiche, Ermüdung, Ballwechsel nach Länge, Vergleich der Tage und unter „Alle“ die Spieler im Vergleich
+- Trainermodus: Nach dem Spiel öffnet „Auswertung ansehen“ über dem Spielfeld eine Auswertung je Spieler mit höchster Ballgeschwindigkeit, Schlägen, Schlagarten, Tempo-Bereichen und Ermüdung, unten der Vergleich aller Spieler. Jedes Spiel ab 1 Minute bekommt eine Auswertung
+- Demo ohne Sensor: enthält ein Beispielspiel für den Trainermodus mit Auswertung
+- Demo: Die Zurück-Geste schließt jetzt auch dort Fenster und Infos
+
 ## 1.0.16 – 12.12.2026
 
 - Mehrere Sensoren: Trennt sich der Sensor im Live-Bild, springt die Live-Ansicht von selbst auf einen noch verbundenen Sensor
