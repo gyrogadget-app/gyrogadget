@@ -2,6 +2,14 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.16 – 12.12.2026
+
+- Mehrere Sensoren: Trennt sich der Sensor im Live-Bild, springt die Live-Ansicht von selbst auf einen noch verbundenen Sensor
+- Live-Ansicht: Neue Kachel „Höchstes Tempo heute“ mit dem Rekord darunter (statt Dauer); Kacheln für höchste Drehung und Rekord entfallen
+- Statistik zeigt überall Tempo in km/h statt Drehung: Höchst- und Durchschnittswerte, Verteilung, Verlauf, Trainings, Ermüdung, Rekorde
+- Schläge: Die Aufteilung beginnt mit Tempo
+- Einstellungen aufgeräumt: Trainermodus und Demo ganz unten; Start-Animation, Einheit der Höchstwerte und Entfernung entfernt
+
 ## 1.0.15 – 10.12.2026
 
 - Große Schrift in Android: Reiter, Live-Bild, Kurven und Legenden passen auf den Bildschirm (Schrift wächst bis 130 %)
