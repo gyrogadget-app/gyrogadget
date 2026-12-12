@@ -24,13 +24,14 @@ Alle Versionen: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases
 
 ## Was die App kann
 
-- **Live:** Der Schläger dreht sich in 3D mit, nach jedem Schlag stehen Schlagart, Tempo, Beschleunigung, Dauer und Drehung auf dem Handy
+- **Live:** Der Schläger dreht sich in 3D mit, nach jedem Schlag stehen Schlagart, Tempo, Beschleunigung und Drehung auf dem Handy, dazu dein höchstes Tempo des Tages und dein Rekord
 - **Treffer, verfehlt oder Rahmen** bei jedem Schlag, einlernbar je Schläger
-- **Schläge und Statistik:** alle Schläge eines Tages, Verteilung nach Schlagart, Bestwerte, Verlauf und Vergleich mit früheren Tagen
+- **Schläge und Statistik:** alle Schläge eines Tages, höchste Ballgeschwindigkeit und Ø Tempo in km/h, Ringe für Schlagarten und Tempo-Bereiche, Ermüdung im Training, Ballwechsel, Rekorde und Vergleich mit früheren Tagen
 - **Schlagarten:** Clear, Smash, Drop, Netz/Unterhand – mit deinen eigenen Schlägen eingelernt, bis zu 8 eigene Schlagarten
 - **Messkurven:** Beschleunigung und Drehung jedes Schlags im Detail
 - **Mehrere Sensoren:** bis zu 4 gleichzeitig, ein Sensor für bis zu 3 Schläger
-- **Trainermodus (Beta):** 1 gegen 1 oder 2 gegen 2, Spielfeld mit dem letzten Schlag jedes Spielers, Vergleich nach dem Spiel
+- **Trainermodus (Beta):** 1 gegen 1 oder 2 gegen 2, Spielfeld mit dem letzten Schlag jedes Spielers
+- **Spielauswertung:** nach jedem Spiel ab 1 Minute je Spieler höchste Ballgeschwindigkeit, Schläge, Schlagarten, Tempo-Bereiche und Ermüdung, unten der Vergleich aller Spieler
 - **Firmware-Updates** für den Sensor per Bluetooth direkt aus der App
 - Der Sensor speichert gut 5.000 Schläge selbst und liefert sie nach, wenn das Handy wieder in der Nähe ist
 
