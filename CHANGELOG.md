@@ -2,6 +2,11 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.18 – 13.12.2026
+
+- Die App gibt es jetzt auch auf Englisch: Auf deutschsprachigen Handys startet sie auf Deutsch, sonst auf Englisch
+- Sprache umstellen unter Einstellungen → App → Sprache (automatisch, Deutsch, English); auch die Benachrichtigung folgt der Sprache
+
 ## 1.0.17 – 12.12.2026
 
 - Spielfeld und Spiele: Die Schlagart steht jetzt bei allen Spielern, nicht nur beim Sensor im Live-Bild. Ein Sensor ohne eigene Erkennung übernimmt die eines schon eingelernten Sensors (vorher „nicht erkannt“)
