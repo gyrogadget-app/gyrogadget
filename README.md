@@ -34,6 +34,7 @@ Alle Versionen: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases
 - **Spielauswertung:** nach jedem Spiel ab 1 Minute je Spieler höchste Ballgeschwindigkeit, Schläge, Schlagarten, Tempo-Bereiche und Ermüdung, unten der Vergleich aller Spieler
 - **Firmware-Updates** für den Sensor per Bluetooth direkt aus der App
 - Der Sensor speichert gut 5.000 Schläge selbst und liefert sie nach, wenn das Handy wieder in der Nähe ist
+- **Deutsch und Englisch:** auf deutschsprachigen Handys startet die App auf Deutsch, sonst auf Englisch; umstellbar unter Einstellungen → App → Sprache
 
 ## Datenschutz
 
@@ -53,7 +54,7 @@ Die App ist kostenlos. Für die Messung brauchst du den GyroGadget-Sensor – Pr
 # GyroGadget (English)
 
 **Shot analysis for badminton** – a 15 g sensor on the racket grip and an Android app.
-Every shot is measured live: stroke type, speed, acceleration, rotation, hit or miss.
+Every shot is measured live: shot type, speed, acceleration, rotation, hit or miss.
 
 ## Download the app
 
@@ -64,10 +65,11 @@ Every shot is measured live: stroke type, speed, acceleration, rotation, hit or 
 3. Start the app. The introduction walks you through connecting the sensor, setting up your racket and your first test shot.
 
 Requires Android 8 or newer with Bluetooth. Without a sensor you can try the app in demo mode with sample data.
+The app is in English and German: it starts in German on German-language phones, otherwise in English (change it under Settings → App → Language).
 
 ## Updates
 
-The app tells you at start-up when a new version is available (can be switched off under Einstellungen → App).
+The app tells you at start-up when a new version is available (can be switched off under Settings → App).
 Install the update over the existing app – all shots and settings are kept.
 All versions: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases)
 
