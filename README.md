@@ -31,6 +31,7 @@ Alle Versionen: [Releases](https://github.com/gyrogadget-app/gyrogadget/releases
 - **Messkurven:** Beschleunigung und Drehung jedes Schlags im Detail
 - **Mehrere Sensoren:** bis zu 4 gleichzeitig, ein Sensor für bis zu 3 Schläger
 - **Trainermodus (Beta):** 1 gegen 1 oder 2 gegen 2, Spielfeld mit dem letzten Schlag jedes Spielers
+- **Spielstand (Beta):** Badminton-Spielstand im Querformat zum Hinlegen an den Spielfeldrand: Tippen gibt den Punkt, die App zählt nach den Regeln (21 Punkte oder BWF 3×15 ab 2027), zeigt Aufschlag und Sätze und liest den Stand nach jedem Punkt vor
 - **Spielauswertung:** nach jedem Spiel ab 1 Minute je Spieler höchste Ballgeschwindigkeit, Schläge, Schlagarten, Tempo-Bereiche und Ermüdung, unten der Vergleich aller Spieler
 - **Firmware-Updates** für den Sensor per Bluetooth direkt aus der App
 - Der Sensor speichert gut 5.000 Schläge selbst und liefert sie nach, wenn das Handy wieder in der Nähe ist
