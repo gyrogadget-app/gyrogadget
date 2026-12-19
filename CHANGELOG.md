@@ -2,10 +2,17 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.0.20 – 20.12.2026
+
+- Spielstand: Die Hinweise zu Satz- und Spielgewinn und Seitenwechsel bleiben länger stehen. Danach fliegen die Kacheln über Kreuz auf die neue Seite, auch beim Knopf „Seiten tauschen“
+- Spielstand: In der Mitte stehen Satz 1 bis 3 untereinander, der laufende Satz hervorgehoben; Sätze und Hinweise größer, auch bei großer Schrift in einer Zeile
+- Spielstand: Die Ansage beginnt erst nach dem Ton, etwas schneller gesprochen; Zahlen größer, Namen oben und Aufschlag unten im Kasten
+- Demo: Das Beispielspiel für den Trainermodus gibt es jetzt auch kurz nach Mitternacht
+
 ## 1.0.19 – 20.12.2026
 
 - Neu: Spielstand (Beta) unter Einstellungen. Zählt ein Badminton-Spiel (Einzel oder Doppel) im Querformat mit großen Zahlen, Aufschlag, Sätzen, Satzball und Matchball; Tippen auf eine Hälfte gibt den Punkt. Im Vollbild ohne Leisten, passt sich der Bildschirmgröße an
-- Spielstand: Zu Beginn tippt der Spieler mit dem GyroScore auf seine Hälfte (Ich gegen Gegner), danach auf die Seite, die zuerst aufschlägt. Lang drücken auf eine Hälfte zieht dort einen Punkt ab
+- Spielstand: Zu Beginn tippst du auf deine Hälfte (Ich gegen Gegner), danach auf die Seite, die zuerst aufschlägt. Lang drücken auf eine Hälfte zieht dort einen Punkt ab
 - Spielstand: Oben links die Regeln wählen und bestätigen: 21 Punkte oder die neuen BWF-Regeln 3×15 ab 2027 (bis 15, spätestens 21, Seitenwechsel im 3. Satz bei 8)
 - Spielstand: Nach jedem Punkt liest das Handy den Stand vor, die Seite mit dem Punkt zuerst, dazu Satzball, Matchball und Seitenwechsel; abschaltbar
 - Spielstand: Satz- und Spielgewinn leuchten in der Farbe des Gewinners mit Ton, der Seitenwechsel im 3. Satz wird groß angezeigt und mit Ton gemeldet
