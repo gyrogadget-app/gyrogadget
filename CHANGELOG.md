@@ -2,6 +2,13 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.1.0 – 21.12.2026
+
+- Spielstand: Rückgängig geht jetzt beliebig viele Schritte zurück, auch nach dem Schließen des Spielstands
+- Spielstand: „Neues Spiel“ fragt nach Einzel oder Doppel und auf Wunsch nach Namen für dich und den Gegner; die Namen stehen dann auf den Kacheln
+- Spielstand: „Seiten tauschen“ dreht nur noch die Anzeige, der Spielstand bleibt gleich
+- Ein laufender Spielstand aus der Version davor wird beim Update einmal zurückgesetzt
+
 ## 1.0.20 – 20.12.2026
 
 - Spielstand: Die Hinweise zu Satz- und Spielgewinn und Seitenwechsel bleiben länger stehen. Danach fliegen die Kacheln über Kreuz auf die neue Seite, auch beim Knopf „Seiten tauschen“
