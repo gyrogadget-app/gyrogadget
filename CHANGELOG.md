@@ -2,6 +2,11 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.1.1 – 21.12.2026
+
+- Spielstand: Oben rechts steht, ob eine Uhr mit GyroScore verbunden ist
+- Spielstand mit der Uhr: Punkte von der Uhr kommen jetzt auch am Handy an
+
 ## 1.1.0 – 21.12.2026
 
 - Spielstand: Rückgängig geht jetzt beliebig viele Schritte zurück, auch nach dem Schließen des Spielstands
