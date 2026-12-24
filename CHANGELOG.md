@@ -2,6 +2,11 @@
 
 Neue Versionen gibt es unter [Releases](https://github.com/gyrogadget-app/gyrogadget/releases) als `gyrogadget.apk`. Die App meldet neue Versionen beim Start selbst.
 
+## 1.1.2 – 24.12.2026
+
+- Schläger: Für jeden Schläger lässt sich der Abstand von der Sensormitte zur Mitte des Schlägerkopfs eintragen, das Tempo rechnet damit. Ohne Angabe gelten 565 mm
+- Spielstand: kleiner Knopf mit Spielfeld links vom Logo im Live-Reiter, nicht mehr Beta
+
 ## 1.1.1 – 21.12.2026
 
 - Spielstand: Oben rechts steht, ob eine Uhr mit GyroScore verbunden ist
